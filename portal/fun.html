@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fun Love Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page fun-page" data-page="fun.html">
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <main class="page-wrap">
+      <section class="panel">
+        <h1>Fun Page</h1>
+        <p class="lead">Just us and a mini love quiz.</p>
+
+        <section class="fun-grid quiz-only">
+          <article class="soft-card">
+            <h2>Mini Love Quiz</h2>
+            <form id="loveQuiz" class="quiz-form">
+              <fieldset>
+                <legend>1) Best surprise date?</legend>
+                <label><input type="radio" name="q1" value="1" required /> You and me alone on a shopping spree.</label>
+                <label><input type="radio" name="q1" value="0" /> Out on a movie night.</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>2) Cutest text from me?</legend>
+                <label><input type="radio" name="q2" value="1" required /> "I hate you"</label>
+                <label><input type="radio" name="q2" value="0" /> "I love you"</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>3) what i would like you to call me as</legend>
+                <label><input type="radio" name="q3" value="1" required /> Idiot</label>
+                <label><input type="radio" name="q3" value="0" /> Mithu</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>4) When was our first date?</legend>
+                <label><input type="radio" name="q4" value="1" required /> 11-04-2025</label>
+                <label><input type="radio" name="q4" value="0" /> 09-04-2025</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>5) when was our first hug</legend>
+                <label><input type="radio" name="q5" value="1" required /> 03-11-2024</label>
+                <label><input type="radio" name="q5" value="0" /> 11-10-2024</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>6) What is my favorite place?</legend>
+                <label><input type="radio" name="q6" value="1" required /> In your lap</label>
+                <label><input type="radio" name="q6" value="0" /> Stuck in traffic</label>
+              </fieldset>
+
+              <button class="btn btn-next" type="submit">Check Score</button>
+            </form>
+            <p id="quizResult" class="result" aria-live="polite"></p>
+          </article>
+        </section>
+      </section>
+
+      <nav class="step-nav" aria-label="Page navigation">
+        <a class="btn btn-back page-link" href="card.html">Back</a>
+        <a class="btn btn-next page-link" href="future.html">Next</a>
+      </nav>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
