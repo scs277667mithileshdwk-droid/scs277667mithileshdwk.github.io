@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page valentine-page" data-page="valentine.html">
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <main class="page-wrap">
+      <section class="panel valentine-panel">
+        <div class="teddy-hang" aria-hidden="true">
+          <span class="teddy-rope"></span>
+          <span class="teddy-bear">🧸</span>
+        </div>
+
+        <h1>Will you be my Valentine?</h1>
+        <p class="lead">
+          I want every season, every smile, and every memory with you.
+        </p>
+
+        <div class="valentine-actions" id="valentineActions">
+          <button id="valentineYes" class="btn btn-next" type="button">Yes</button>
+          <button id="valentineNo" class="btn btn-back" type="button">No</button>
+        </div>
+
+        <p id="valentineResult" class="result" aria-live="polite"></p>
+      </section>
+
+      <nav class="step-nav" aria-label="Page navigation">
+        <a class="btn btn-back page-link" href="secret.html">Back</a>
+      </nav>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
